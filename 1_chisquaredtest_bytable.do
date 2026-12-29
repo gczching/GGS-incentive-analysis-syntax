@@ -7,13 +7,10 @@ Syntax description:
 	- Stage 2 (15 vs 20)
 - Stage 1 and Stage 2
 - Stage 1 20 vs Stage 2 20
-* Updated 24/03/2026
 ------------------------------------------------------------------------------*/
 
 * Please adjust directory accordingly 
-	global root 	"C:\Users\User\OneDrive - University of Southampton\UKGGS\Data\"	
-	
-	use "~\OneDrive - University of Southampton\Project_Surveylength\statafile\temp\ggs_internal_clean", clear
+	use "ggs_internal_clean", clear
 	
 	* Create binary variable to compare GBP20 in Stage 1 and Stage 2
 	keep if NCOutCome==110 
